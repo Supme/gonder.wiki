@@ -9,6 +9,7 @@
 * Забираем последнюю версию `go get -u github.com/Supme/gonder`
 * Переходим в каталог пакета `cd $GOPATH/src/github.com/supme/gonder`
 * Компилируем `go build`
+Можно взять готовый собранный архив [тут](https://github.com/Supme/gonder/releases)
 
 ### Подготавливаемся к запуску
 * Создаём нового пользователя с домашней папкой
